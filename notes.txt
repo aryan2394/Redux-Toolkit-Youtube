@@ -1,0 +1,40 @@
+Redux kya hai?
+
+Redux ek state management library hai (mostly React ke saath use hoti hai) jo app ke data (state) ko ek centralized jagah par store karti hai.
+
+👉 Simple words mein:
+
+Redux = ek global store jahan tumhare app ka saara important data safe hota hai
+
+🔹 Problem kya thi (Redux ki jarurat kyu padi)?
+
+React mein by default hum state ko manage karte hain:
+
+useState
+props
+⚠️ Issue 1: Prop Drilling
+
+Socho tumhare paas structure hai:
+
+App → Parent → Child → GrandChild
+
+Agar data App mein hai aur GrandChild ko chahiye, toh:
+👉 har component ke through pass karna padega (props se)
+
+Isko bolte hain prop drilling 😵
+
+⚠️ Issue 2: Complex State Management
+
+Jab app bada ho jata hai:
+
+multiple components
+shared data
+frequent updates
+
+👉 State manage karna messy ho jata hai
+
+🔹 Redux kya solution deta hai?
+
+Redux bolta hai:
+
+"Ek hi jagah par state rakho (store), aur sab wahi se access karo"
